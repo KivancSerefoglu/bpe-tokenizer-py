@@ -28,3 +28,7 @@ htmlcov/
 *.log
 vocab.txt
 result.txt
+
+# Course material (kept locally, not published)
+*.doc
+*.docx
