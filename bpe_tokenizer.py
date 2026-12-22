@@ -7,9 +7,8 @@ from collections import Counter
 
 STOP = "|"
 
-LAST_NAME = "Serefoglu"
-FIRST_NAME = "Kivanc"
-A_NUMBER = "A20656853"
+VOCAB_FILE = "vocab.txt"
+RESULT_FILE = "result.txt"
 
 
 def read_text_file(file_name: Path) -> str:
@@ -288,12 +287,12 @@ def main():
 
     vocab_file = (
         script_directory
-        / f"CS585_P01_{A_NUMBER}_VOCAB.txt"
+        / VOCAB_FILE
     )
 
     result_file = (
         script_directory
-        / f"CS585_P01_{A_NUMBER}_RESULT.txt"
+        / RESULT_FILE
     )
 
     # ---------------------------
@@ -313,11 +312,6 @@ def main():
     # ---------------------------
     # Screen output
     # ---------------------------
-
-    print(
-        f"{LAST_NAME}, {FIRST_NAME}, "
-        f"{A_NUMBER} solution:"
-    )
 
     print(f"Number of merges: {K}")
     print(

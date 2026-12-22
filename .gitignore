@@ -26,3 +26,5 @@ htmlcov/
 # Assignment/runtime output
 *.out
 *.log
+vocab.txt
+result.txt
